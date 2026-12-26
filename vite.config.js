@@ -8,6 +8,6 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-    base: '/', // Important for custom domains
+  base: '/',  // Custom domain uses root path
 
 })
